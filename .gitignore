@@ -1,0 +1,6 @@
+# Ignorar archivos de entorno
+.env
+
+
+# Ignorar carpeta de dependencias (vendor)
+vendor/
